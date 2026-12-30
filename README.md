@@ -1,5 +1,7 @@
 # RootX Img
 
+**Live:** https://rootx-img.vercel.app
+
 Free image hosting with instant direct links — upload an image, get a permanent CDN-backed URL. No signup required.
 
 Built with Next.js (App Router) and deployed on Vercel. Uploaded images are stored in a private GitHub repository and served through the app's own `/i/<id>.<ext>` route with immutable CDN caching, so links stay clean and fast.
