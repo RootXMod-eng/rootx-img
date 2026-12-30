@@ -458,6 +458,18 @@ export default function Uploader() {
 
   return (
     <div className="uploader">
+      <div className="uploader-bar" aria-hidden="true">
+        <span className="win-dots">
+          <i />
+          <i />
+          <i />
+        </span>
+        <span className="win-title">rootx-img · upload</span>
+        <span className="win-live">
+          <span className="pulse-dot" />
+          Secure upload
+        </span>
+      </div>
       <div
         className={`dropzone${dragging ? " dragging" : ""}`}
         onDragEnter={onDragEnter}
