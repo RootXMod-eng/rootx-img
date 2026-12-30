@@ -11,7 +11,7 @@ type Star = {
   color: string;
 };
 
-const COLORS = ["#ffffff", "#c7d2fe", "#a5f3fc", "#e9d5ff", "#fbcfe8", "#fde68a"];
+const COLORS = ["#5B7CFA", "#5AD7F5", "#8D7CF6", "#F58FB4", "#F2B84B", "#6C8CFF", "#ffffff"];
 
 export default function StarField() {
   const canvasRef = useRef<HTMLCanvasElement>(null);
@@ -71,12 +71,12 @@ export default function StarField() {
             star.x = Math.random() * width;
           }
         }
-        const alpha = 0.3 + 0.6 * (0.5 + 0.5 * Math.sin(star.tw));
+        const alpha = 0.3 + 0.55 * (0.5 + 0.5 * Math.sin(star.tw));
         const px = star.x + cursorX * (6 + star.z * 28);
         const py = star.y + cursorY * (4 + star.z * 18);
-        const radius = star.r * (0.55 + star.z * 0.85);
+        const radius = star.r * (0.65 + star.z * 0.9);
 
-        ctx.globalAlpha = alpha * (0.35 + star.z * 0.65);
+        ctx.globalAlpha = alpha * (0.4 + star.z * 0.55);
         ctx.fillStyle = star.color;
         if (star.z > 0.78) {
           ctx.shadowBlur = 8;
